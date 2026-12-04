@@ -1,0 +1,19 @@
+{
+  "id": 1,
+  "input": "05-secim.md",
+  "input_sha256": "2c19aaeb968b871c3bbb5f3a4d072a66a5b7fa4d1b472650cb30d744efa624ba",
+  "output": "07-sentez-v1.md",
+  "roles": [
+    "cto",
+    "hedef-kullanici"
+  ],
+  "started_at": "2030-02-01T12:00:00+00:00",
+  "brief_sha256": "536a52d2898ed6c96878ad0c0bfc6134ae140bc7d3d6ea28e8347cb433c75077",
+  "output_sha256": "ee1db8c922c2aafe9b257d250dfa8cdc34d2ae6864f84cff6af43ec8247958dd",
+  "files": {
+    "hedef-kullanici.md": "4ec3c978214864e087002db624bf21e69de4fcfcd4a316c9aa4ecc9a6d4dee86",
+    "cto.md": "b2e9e5c41727b10bae00af285b6efa7de35da026e2ab77faa950db30b86b56e0",
+    "05-secim.md": "2c19aaeb968b871c3bbb5f3a4d072a66a5b7fa4d1b472650cb30d744efa624ba",
+    "07-sentez-v1.md": "ee1db8c922c2aafe9b257d250dfa8cdc34d2ae6864f84cff6af43ec8247958dd"
+  }
+}

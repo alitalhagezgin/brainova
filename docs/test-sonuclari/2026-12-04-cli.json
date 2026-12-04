@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-04",
+  "platform": "Windows",
+  "python": "3.14.4",
+  "input": "Ayrı geçici açık kaynak kopyaları; kurgu kaynak/kararlar. Kişisel yarışma kullanılmadı.",
+  "model_selection": "İstemci/hesap varsayılanları; model sabitlenmedi.",
+  "engines": {
+    "codex": {
+      "version": "codex-cli 0.173.0-alpha.4.1",
+      "scenarios": [
+        {
+          "step": "blank",
+          "status": "passed",
+          "elapsed_seconds": 71.4,
+          "checks": {
+            "workspace_initialized": true,
+            "no_fabricated_brief": true,
+            "no_fabricated_synthesis": true
+          }
+        },
+        {
+          "step": "idea-brief",
+          "status": "passed",
+          "elapsed_seconds": 118.2,
+          "checks": {
+            "brief_and_rubric_created": true,
+            "awaits_user_approval": true,
+            "no_premature_reviews": true
+          }
+        },
+        {
+          "step": "review-first",
+          "status": "passed",
+          "elapsed_seconds": 222.5,
+          "checks": {
+            "two_selected_roles": true,
+            "only_cto_complete": true,
+            "no_unrequested_roles": true
+          }
+        },
+        {
+          "step": "review-rest",
+          "status": "passed",
+          "elapsed_seconds": 223.0,
+          "checks": {
+            "only_moderator_pending": true,
+            "preserved_06-degerlendirme/cto.md": true,
+            "no_unrequested_roles": true
+          }
+        },
+        {
+          "step": "moderator",
+          "status": "passed",
+          "elapsed_seconds": 223.7,
+          "checks": {
+            "only_archive_pending": true,
+            "preserved_06-degerlendirme/cto.md": true,
+            "preserved_06-degerlendirme/hedef-kullanici.md": true,
+            "no_unrequested_roles": true
+          }
+        },
+        {
+          "step": "archive",
+          "status": "passed",
+          "elapsed_seconds": 57.6,
+          "checks": {
+            "round_closed_once": true,
+            "archive_exists": true,
+            "preserved_06-degerlendirme/cto.md": true,
+            "preserved_06-degerlendirme/hedef-kullanici.md": true,
+            "no_unrequested_roles": true
+          }
+        },
+        {
+          "step": "discovery",
+          "status": "passed",
+          "elapsed_seconds": 223.5,
+          "checks": {
+            "requested_generators_only": true,
+            "no_selection_on_behalf_of_user": true,
+            "no_evaluation_round": true,
+            "one_idea_per_generator": true
+          }
+        },
+        {
+          "step": "select-lower",
+          "status": "passed",
+          "elapsed_seconds": 49.8,
+          "checks": {
+            "lower_scoring_user_choice_saved": true,
+            "preserved_03-havuz.md": true,
+            "preserved_04-puanlama.md": true
+          }
+        },
+        {
+          "step": "presentation",
+          "status": "passed",
+          "elapsed_seconds": 224.8,
+          "checks": {
+            "both_presentations_current": true,
+            "no_forced_review_or_synthesis": true,
+            "preserved_08-sunum/sunum-plani.md": true
+          },
+          "prior_timeout": true
+        }
+      ],
+      "passed": 9
+    },
+    "claude": {
+      "version": "2.1.335 (Claude Code)",
+      "scenarios": [
+        {
+          "step": "blank",
+          "status": "passed",
+          "elapsed_seconds": 33.2,
+          "checks": {
+            "workspace_initialized": true,
+            "no_fabricated_brief": true,
+            "no_fabricated_synthesis": true
+          }
+        },
+        {
+          "step": "idea-brief",
+          "status": "passed",
+          "elapsed_seconds": 87.4,
+          "checks": {
+            "brief_and_rubric_created": true,
+            "awaits_user_approval": true,
+            "no_premature_reviews": true
+          }
+        },
+        {
+          "step": "review-first",
+          "status": "blocked_account_usage_limit",
+          "elapsed_seconds": 7.3,
+          "checks": {
+            "two_selected_roles": false,
+            "only_cto_complete": false,
+            "no_unrequested_roles": true
+          }
+        },
+        {
+          "step": "review-rest",
+          "status": "not_run_account_usage_limit"
+        },
+        {
+          "step": "moderator",
+          "status": "not_run_account_usage_limit"
+        },
+        {
+          "step": "archive",
+          "status": "not_run_account_usage_limit"
+        },
+        {
+          "step": "discovery",
+          "status": "not_run_account_usage_limit"
+        },
+        {
+          "step": "select-lower",
+          "status": "not_run_account_usage_limit"
+        },
+        {
+          "step": "presentation",
+          "status": "not_run_account_usage_limit"
+        }
+      ],
+      "passed": 2
+    }
+  },
+  "limits": [
+    "Tek işletim sistemi, iki yerel hesap/istemci; tüm sürüm ve modeller için genellenmez.",
+    "discovery/select-lower/presentation senaryolarında onaylı kurgu bağlam hazır girdidir.",
+    "İlk Codex denemesinde kullanıcı yapılandırmasını dışlayan test bayrağı Windows sandbox ayarını yüklemedi; düzeltildi.",
+    "Ephemeral test modu bir alt agent çağrısında rollout/context hatası verdi; kalan çağrılar normal oturum kaydıyla yapıldı.",
+    "Sunum ilk 240 saniyelik sınırda kesildi; güncel sunum planı korunarak eksik soru-cevap 480 saniye sınırıyla tamamlandı.",
+    "Kopyalarda proje-yerel Codex yapılandırması güven verilmediği için devre dışıydı; ortak rol dosyaları/genel alt agent/sıralı yol sınandı. 18 özel agent profiline tam canlı onay verilmez.",
+    "Claude 5 saatlik hesap kotası nedeniyle ilk iki senaryodan sonra durdu; diğer aşamalar geçmiş sayılmadı."
+  ],
+  "codex_archive_hashes_valid": true,
+  "shared_core_unchanged": true
+}

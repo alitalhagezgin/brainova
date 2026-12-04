@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "name": "analoji-ustasi",
+      "description": "Uzak sektörlerden çözüm mekanizmaları taşıyarak seçilen kapsamda fikir ve hibrit üretir.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Generate ideas by transferring mechanisms from distant fields."
+    },
+    {
+      "name": "cto",
+      "description": "Fikri teknik fizibilite, kişi/ekip kapasitesi, MVP ve teknik risklerle değerlendirir.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Review technical feasibility, individual/team capacity, MVP scope and operational risks."
+    },
+    {
+      "name": "hedef-kullanici",
+      "description": "Açıkça simüle bir persona ile kullanım, ödeme ve alışkanlık değişimini sorgular.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Use an explicitly simulated persona to examine adoption, payment and habit changes."
+    },
+    {
+      "name": "is-modeli-mimari",
+      "description": "Ödeyen, değer önerisi, pilot ve varsayımlı birim ekonomi üzerinden fikir üretir.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Generate ideas from value, payer, pilot and assumption-labelled unit economics."
+    },
+    {
+      "name": "joker",
+      "description": "Varsayım kırma ve yaratıcı tekniklerle seçilen kapsamda fikir ve hibrit üretir.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Generate ideas by challenging assumptions and using creative thinking techniques."
+    },
+    {
+      "name": "juri-simulatoru",
+      "description": "Onaylı rubrikle fikirleri 0–100 toplamda karşılaştırır; isteğe bağlı kör kalibrasyona katılır.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Compare ideas against the approved rubric; optionally score blinded calibration cards."
+    },
+    {
+      "name": "juri-uyesi",
+      "description": "Belirtilen kartı yarışmanın kriterleri, anlatım ve demo beklentisiyle değerlendirir.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Review the specified card against competition criteria, clarity and demonstration expectations."
+    },
+    {
+      "name": "kurator",
+      "description": "Yalnız aktif fikirleri kaynak ID’leriyle birleştirir, kullanıcı hedefiyle aday havuzu çıkarır.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "Glob"
+      ],
+      "description_en": "Merge active ideas while preserving source IDs and the user’s priorities."
+    },
+    {
+      "name": "moderator",
+      "description": "Seçilmiş rol raporlarını kullanıcı kısıtlarını koruyarak önerilen yeni karta sentezler.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "Glob"
+      ],
+      "description_en": "Synthesize selected reviews into a proposed card while preserving user constraints."
+    },
+    {
+      "name": "problem-avcisi",
+      "description": "Paydaşların acılarını kaynak ve varsayım ayrımıyla araştırarak fikir üretir.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Generate ideas from stakeholder pain points with evidence and assumptions separated."
+    },
+    {
+      "name": "rakip-arastirmaci",
+      "description": "Benzer ürün, girişim ve patentleri kaynaklarıyla araştırır; farklılaşmayı sorgular.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Research similar products, companies and patents with sources; examine differentiation."
+    },
+    {
+      "name": "regulasyon-etik",
+      "description": "Veri koruma, güncel sektör kuralları, etik ve erişilebilirlik risklerini değerlendirir.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Review data protection, sector rules, ethics and accessibility risks."
+    },
+    {
+      "name": "seytanin-avukati",
+      "description": "Başarısızlık senaryoları ve gizli varsayımlarla fikri stres testine sokar.",
+      "claude_tools": [
+        "Read",
+        "Write"
+      ],
+      "description_en": "Stress-test an idea through hidden assumptions and failure scenarios."
+    },
+    {
+      "name": "soru-cevap-kocu",
+      "description": "Kaynak karta dayanan jüri soru bankası, dürüst cevaplar ve prova planı hazırlar.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "Glob"
+      ],
+      "description_en": "Prepare evidence-based jury questions, honest answers and rehearsal plans."
+    },
+    {
+      "name": "sunum-mimari",
+      "description": "Mevcut kartı değiştirmeden sunum akışı, demo, materyal ve prova planı hazırlar.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "Glob"
+      ],
+      "description_en": "Prepare a presentation, demo, materials and rehearsal plan without changing the idea."
+    },
+    {
+      "name": "teknoloji-kasifi",
+      "description": "Alanla ilgili teknolojileri araştırır; teknoloji gerekçesi açık fikirler üretir.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Research relevant technology and generate ideas with a clear reason for using it."
+    },
+    {
+      "name": "yarisma-analisti",
+      "description": "Gerçek kaynaklardan brief/rubrik çıkarır; istenirse kalibrasyon seti hazırlar.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "Glob",
+        "Grep",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Create a brief and rubric from actual sources; prepare calibration data only if requested."
+    },
+    {
+      "name": "yatirimci",
+      "description": "Kaynaklı/varsayımlı pazar hesabı, ölçeklenme, gelir ve ekip uyumunu değerlendirir.",
+      "claude_tools": [
+        "Read",
+        "Write",
+        "WebSearch",
+        "WebFetch"
+      ],
+      "description_en": "Review market assumptions, revenue, scale and founder/team fit."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "yarisma-baslat",
+      "description": "Yarışmayı ve kullanıcının başlangıç yolunu tanımlar; brief ve rubriği onaya sunar.",
+      "arguments": "[slug]",
+      "aliases": [
+        "start-competition"
+      ],
+      "description_en": "Start or continue a competition; establish the user’s route and seek brief/rubric approval."
+    },
+    {
+      "name": "ekip",
+      "description": "Tek kişi veya ekibin bu yarışmaya ayırdığı kapasiteyi kaydeder.",
+      "arguments": "[slug]",
+      "aliases": [
+        "team"
+      ],
+      "description_en": "Record the individual or team’s actual capacity for this competition."
+    },
+    {
+      "name": "fikir-uret",
+      "description": "Kullanıcının seçtiği üreticilerle fikir ve isteğe bağlı hibrit üretir.",
+      "arguments": "<slug>",
+      "aliases": [
+        "generate-ideas"
+      ],
+      "description_en": "Generate ideas with selected roles and an optional hybrid round."
+    },
+    {
+      "name": "fikir-ele",
+      "description": "Fikirleri karşılaştırır; kullanıcının havuzdan veya dışarıdan seçimini kaydeder.",
+      "arguments": "<slug>",
+      "aliases": [
+        "compare-ideas"
+      ],
+      "description_en": "Compare options and record the user’s choice, including an existing idea."
+    },
+    {
+      "name": "fikir-degerlendir",
+      "description": "Seçilen rollerle değerlendirme ve sürümlü sentez üretir; açık turu sürdürür.",
+      "arguments": "<slug> [rol1,rol2,...]",
+      "aliases": [
+        "review-idea"
+      ],
+      "description_en": "Review the selected idea, resume missing work and produce a versioned synthesis."
+    },
+    {
+      "name": "sunum-hazirla",
+      "description": "Mevcut karttan sunum planı ve soru-cevap hazırlar.",
+      "arguments": "<slug>",
+      "aliases": [
+        "prepare-presentation"
+      ],
+      "description_en": "Prepare a presentation plan and Q&A from the chosen card."
+    },
+    {
+      "name": "durum",
+      "description": "Yarışmaların durumunu dosyalarla doğrular ve kalan işi gösterir.",
+      "arguments": "[slug]",
+      "aliases": [
+        "status"
+      ],
+      "description_en": "Show competition status and the exact remaining work."
+    },
+    {
+      "name": "hafiza",
+      "description": "İsteğe bağlı bilgi grafiğini yönetir; temel akıştan bağımsızdır.",
+      "arguments": "[guncelle | soru]",
+      "aliases": [
+        "memory"
+      ],
+      "description_en": "Manage the optional knowledge graph separately from the core workflow."
+    }
+  ]
+}

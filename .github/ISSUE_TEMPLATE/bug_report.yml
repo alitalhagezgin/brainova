@@ -1,0 +1,23 @@
+name: Hata bildirimi
+description: Yeniden üretilebilir bir Brainova sorunu bildirin.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Ortam
+      description: Araç/sürüm ve işletim sistemi; hesap veya kişisel bilgi eklemeyin.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Yeniden üretme adımları
+      description: Kısa kurgu örnek kullanın; özel yarışma dosyalarını eklemek gerekmez.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Beklenen ve gerçekleşen davranış
+    validations:
+      required: true
