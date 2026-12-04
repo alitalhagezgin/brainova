@@ -1,0 +1,17 @@
+# Yarışma çalışmaları yereldir: fikirler, değerlendirmeler ve ekip dosyaları (kişisel bilgi) git'e girmez.
+# Sadece boş şablon paylaşılır.
+yarismalar/*
+!yarismalar/_sablon/
+
+# graphify bilgi grafiği: türetilmiş veri, yarışma içeriği ve makineye özel yollar içerir.
+# Herkes kendi grafiğini /hafiza guncelle ile üretir.
+graphify-out/
+
+# Kuruluma özel graf topluluk adları (yarışma içeriği içerebilir)
+.claude/graf/topluluk-adlari.json
+
+# Yerel Claude Code ayarları
+.claude/settings.local.json
+
+__pycache__/
+*.pyc

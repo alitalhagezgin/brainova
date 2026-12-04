@@ -1,0 +1,8 @@
+{
+  "_aciklama": "graf-birlestir.py elle birlestirme listesi. Anahtar: korunacak (kanonik) dugum id'si. Deger: ona katilacak dugum id'leri. Ajan ve komut tekrarlari otomatik bulunur, buraya sadece otomatik kurala uymayan ayni-kavram ciftleri yazilir. Yarisma icerigi (yarismalar/<slug>/) dugumlerini buraya yazma: farkli dosyalardaki ayni kavram, turlar arasi iz olarak ayri kalmalidir.",
+  "birlestir": {
+    "claude_hafiza_katmanlari": [
+      "readme_uc_katmanli_hafiza"
+    ]
+  }
+}
