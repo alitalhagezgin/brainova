@@ -10,7 +10,7 @@ Bu komut **hiçbir agent çağırmaz** ve hiçbir fikir/değerlendirme dosyasın
 
 ## A) Argüman boşsa: genel bakış
 
-1. `yarismalar/` altındaki tüm klasörleri listele (`_sablon` ve `_ornek` hariç).
+1. `yarismalar/` altındaki tüm klasörleri listele (`_sablon` ve `_ornek` hariç). Hiç klasör yoksa "Henüz yarışma yok. Başlamak için: `/yarisma-baslat <slug>`" de ve dur.
 2. Her biri için `durum.md`'yi oku (yoksa B-2'deki tarama mantığıyla kaba durumu dosyalardan çıkar
    ve "durum.md yok" diye işaretle).
 3. Tek bir tablo göster:

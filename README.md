@@ -17,20 +17,22 @@ rolün stres testinden geçirerek her turda daha güçlü bir versiyona taşır.
 ## İçindekiler
 
 1. [Neden Brainova?](#neden-brainova)
-2. [Hızlı başlangıç](#hızlı-başlangıç)
-3. [Hattın genel görünümü](#hattın-genel-görünümü)
-4. [Aşama aşama ne olur?](#aşama-aşama-ne-olur)
-5. [Ekip bağlamı](#ekip-bağlamı)
-6. [Hafıza: durum.md ve graphify](#hafıza-durummd-ve-graphify)
-7. [Agent kadrosu](#agent-kadrosu)
-8. [Komutlar](#komutlar)
-9. [Klasör yapısı](#klasör-yapısı)
-10. [Fikir kartı ve değerlendirme şablonu](#fikir-kartı-ve-değerlendirme-şablonu)
-11. [Kazanan örüntüler referansı](#kazanan-örüntüler-referansı)
-12. [Tasarım ilkeleri](#tasarım-ilkeleri)
-13. [İpuçları ve sık sorulanlar](#ipuçları-ve-sık-sorulanlar)
-14. [Bilinen sınırlar](#bilinen-sınırlar)
-15. [Yol haritası](#yol-haritası)
+2. [Kurulum](#kurulum)
+3. [Hızlı başlangıç](#hızlı-başlangıç)
+4. [Hattın genel görünümü](#hattın-genel-görünümü)
+5. [Aşama aşama ne olur?](#aşama-aşama-ne-olur)
+6. [Ekip bağlamı](#ekip-bağlamı)
+7. [Hafıza: durum.md ve graphify](#hafıza-durummd-ve-graphify)
+8. [Agent kadrosu](#agent-kadrosu)
+9. [Komutlar](#komutlar)
+10. [Klasör yapısı](#klasör-yapısı)
+11. [Fikir kartı ve değerlendirme şablonu](#fikir-kartı-ve-değerlendirme-şablonu)
+12. [Kazanan örüntüler referansı](#kazanan-örüntüler-referansı)
+13. [Tasarım ilkeleri](#tasarım-ilkeleri)
+14. [İpuçları ve sık sorulanlar](#ipuçları-ve-sık-sorulanlar)
+15. [Bilinen sınırlar](#bilinen-sınırlar)
+16. [Yol haritası](#yol-haritası)
+17. [Lisans](#lisans)
 
 ---
 
@@ -52,11 +54,64 @@ ayrı ayrı hedefler:
 
 ---
 
+## Kurulum
+
+### 1. Gerekenler
+
+| Araç | Ne için | Zorunlu mu? |
+|---|---|---|
+| [Claude Code](https://claude.com/claude-code) (terminal, masaüstü uygulaması veya VS Code eklentisi) | Tüm agent'ları ve komutları çalıştırır | Evet |
+| Git | Repoyu indirmek ve güncellemek | Evet |
+| [uv](https://docs.astral.sh/uv/) | graphify'ı kurmak (Python'u kendisi getirir) | Sadece bilgi grafiği için |
+
+Web araştırması yapan agent'lar (yarisma-analisti, problem-avcisi, rakip-arastirmaci vb.) Claude
+Code'un kendi web arama araçlarını kullanır. Ayrı bir API anahtarı gerekmez.
+
+### 2. Repoyu indir ve aç
+
+```bash
+git clone https://github.com/alitalhagezgin/brainova.git
+cd brainova
+claude
+```
+
+Agent'lar (`.claude/agents/`) ve komutlar (`.claude/commands/`) proje açıldığında otomatik
+tanınır. Kurulumu doğrulamak için Claude Code içinde `/durum` yaz: "Henüz yarışma
+yok…" cevabı gelmeli. `/agents` ile 18 agent'ın listelendiğini de görebilirsin.
+
+### 3. (İsteğe bağlı) Bilgi grafiği: graphify
+
+`/hafiza` komutu ve projeler arası sorular için gereklidir. Brainova'nın geri kalanı graphify
+olmadan da tam çalışır.
+
+```bash
+uv tool install graphifyy          # paket adı çift "y" ile
+graphify install                   # graphify skill'ini Claude Code'a ekler
+                                   # Windows'ta: graphify install --platform windows
+```
+
+Sonra Claude Code içinde `/hafiza guncelle` çalıştır. İlk çalıştırma tüm dosyaları okur ve token
+harcar; sonrakiler sadece değişen dosyaları işler. Grafik `graphify-out/` altına yazılır, bu klasör
+git'e girmez: herkes kendi grafiğini üretir. Grafik her güncellemeden sonra
+`.claude/graf/birlestir.py` ile temizlenir (aynı agent'ın tekrarlanan düğümleri birleştirilir);
+bunu `/hafiza` kendisi yapar.
+
+### 4. Gizlilik: ne paylaşılır, ne paylaşılmaz
+
+`.gitignore` yarışma çalışmalarını repoya sokmaz:
+
+- `yarismalar/` altında **sadece `_sablon/`** paylaşılır. Senin yarışma klasörlerin (fikirler,
+  değerlendirmeler, `00-ekip.md` içindeki kişisel bilgiler) yerelde kalır.
+- `graphify-out/` ve `.claude/graf/topluluk-adlari.json` yarışma içeriği taşıyabildiği için
+  paylaşılmaz.
+
+Bu repoyu fork'layıp kendi çalışmalarını da yayınlamak istersen bu satırları bilerek değiştir.
+
+---
+
 ## Hızlı başlangıç
 
-Gerekenler: [Claude Code](https://claude.com/claude-code) ve bu klasör. Agent'lar
-`.claude/agents/`, komutlar `.claude/commands/` altındadır ve otomatik tanınır. Bilgi grafiği
-için ayrıca `graphify` skill'i ve Python paketi gerekir (isteğe bağlı).
+Kurulumu yaptıysan (bkz. [Kurulum](#kurulum)) ilk yarışmayı şöyle başlatırsın:
 
 ```text
 1. /yarisma-baslat <slug>         → klasör oluşur; şartnameyi 00-kaynak/ içine koy
@@ -387,6 +442,7 @@ Agent tanımları: [.claude/agents/](.claude/agents/) · Komutlar: [.claude/comm
 brainova/
 ├── CLAUDE.md                  ← agent'ların uyduğu kurallar ve şablonlar (tek doğruluk kaynağı)
 ├── README.md                  ← bu dosya
+├── LICENSE                    ← MIT
 ├── referans/
 │   └── kazanan-oruntuler.md   ← 606 kazanan projeden çıkarılmış örüntüler + kontrol listesi
 ├── graphify-out/              ← bilgi grafiği (/hafiza ile üretilir; türetilmiş veri)
@@ -454,6 +510,10 @@ Cevaplanması gereken sorular · **Puan X/10**. Tam şablon [CLAUDE.md](CLAUDE.m
 
 Kural: Bu dosyadan **örüntü alınır, proje kopyalanmaz**. Brief veya rubrikle çelişirse brief ve
 rubrik geçerlidir.
+
+Kaynak: Ved Thakar, ["The Hackathon Winners Playbook: Patterns From 600+ Winning Projects"](https://app.notion.com/p/The-Hackathon-Winners-Playbook-Patterns-From-600-Winning-Projects-e5c1c82b9ed6827ea556013027079c50).
+Dosya bu çalışmadan yararlanılarak Türkçe hazırlanmış bir özet ve uyarlamadır; özgün çalışmanın
+hakları sahibine aittir.
 
 ---
 
@@ -556,3 +616,11 @@ model önerilir.
       dosyasında birleştirilir.
 - [ ] **Örnek yarışma (`yarismalar/_ornek/`).** Tüm aşamaları dolu kısa bir örnek. Yeni
       kullanıcılar ve agent değişikliklerinin testi için kullanılır.
+
+---
+
+## Lisans
+
+[MIT](LICENSE). Brainova'yı kullanabilir, değiştirebilir ve dağıtabilirsin; lisans metnini korumak yeterli.
+`referans/kazanan-oruntuler.md` dosyasının dayandığı özgün çalışma bu lisansın kapsamında değildir
+(bkz. [Kazanan örüntüler referansı](#kazanan-örüntüler-referansı)).
