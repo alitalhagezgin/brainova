@@ -13,15 +13,16 @@ kullanıcının güncel isteği belirler.
 
 ## Kaldığımız yer
 
-- **Durum:** 1. aşama sürüyor; değişiklikler incelendi ve paylaşılabilir temiz kopya doğrulandı.
+- **Durum:** 1. aşama sürüyor; temiz kopya, PowerShell başlatıcısı ve altı uzak CI kontrolü doğrulandı.
 - **Mevcut aşama:** 1 — Mevcut sürümü sabitleme.
-- **Sıradaki iş:** `feat/terminal-first-open-source` dalını GitHub'a gönderip PR üzerinden
-  altı CI kontrolünü doğrulamak ve `main` ile birleştirmek.
+- **Sıradaki iş:** İlk sürüm adayının destek kapsamını ve bilinen sınırlarını içeren
+  notları hazırlamak. Entegrasyon [PR #1](https://github.com/alitalhagezgin/brainova/pull/1) ile izlenir.
 - **Başlangıç doğrulaması:** 66 otomatik test, 52 üretilmiş giriş ve belge bağlantısı
   kontrolleri geçti. Bu sonuç uzak CI çalıştırması veya bütün platformların canlı onayı değildir.
 - **Mevcut temel:** Ortak çekirdek, Claude Code/Codex girişleri, Türkçe/İngilizce kullanım,
   terminal yardımcıları, Windows PowerShell başlatıcısı ve isteğe bağlı Pixel Agents gözlemcisi.
 - **Canlı denemelerin kapsamı:** [Uyumluluk kaydında](uyumluluk-kontrolu.md).
+- **Entegrasyon doğrulaması:** [Temiz kopya, PowerShell ve GitHub CI kaydı](test-sonuclari/2026-12-04-integration.json).
 
 Yeni Codex oturumunda şu isteği yazabilirsin:
 
@@ -49,8 +50,8 @@ ve varsa kalan sınırları belirt. Önceki bir kontrolü yeni çalıştırılm�
 
 - [x] Bekleyen değişiklikleri inceleyip anlaşılır değişiklik paketlerine ayır.
 - [x] Yalnız paylaşılabilir dosyaları içeren temiz bir kopyada kurulum ve ilk çalışmayı doğrula.
-- [ ] Windows PowerShell başlatıcısını, gerçek Python ve Store kısayolu gibi farklı ortamlarla sına.
-- [ ] GitHub CI matrisini Windows/macOS/Linux ve Python 3.11/3.13 için çalıştır; gerçek sonuçları kaydet.
+- [x] Windows PowerShell başlatıcısını, gerçek Python ve Store kısayolu gibi farklı ortamlarla sına.
+- [x] GitHub CI matrisini Windows/macOS/Linux ve Python 3.11/3.13 için çalıştır; gerçek sonuçları kaydet.
 - [ ] Destek kapsamını ve bilinen sınırları içeren ilk sürüm adayının notlarını hazırla.
 
 **Çıktı:** Yeniden kurulabilen, kontrolleri kayıtlı ilk sürüm adayı.
@@ -60,7 +61,10 @@ Temiz kopya denemesi kişinin mevcut yarışmalarına veya makineye özel ayarla
 isteğe bağlı Pixel Agents ve belgeler tek entegrasyon PR'ında incelenecek şekilde gruplandı.
 Git indeksindeki 190 paylaşılabilir dosya denetlendi. İndeksten çıkarılan temiz kopyada
 66 test, 52 giriş, belge kontrolleri, `doctor`, boş liste, İngilizce başlangıç ve iki
-durum girişi geçti. Yeni model çağrısı yapılmadı; uzak CI sonucu henüz bekleniyor.
+durum girişi geçti. PowerShell 5.1 ve 7'de Store kısayolu/uv, PATH'teki gerçek Python ve
+Python bulunamaması senaryoları doğrulandı. GitHub'da altı matris hücresi başarıyla
+tamamlandı. [Entegrasyon kaydı](test-sonuclari/2026-12-04-integration.json) denenen commit'i
+ve gerçek CI bağlantısını içerir; yeni model çağrısı yapılmadı.
 
 ## 2. Çalışma verilerinin güvenilirliği
 

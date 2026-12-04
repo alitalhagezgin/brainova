@@ -13,15 +13,16 @@ which work to carry out.
 
 ## Resume point
 
-- **Status:** Phase 1 is in progress; changes were reviewed and a public-only clean copy was verified.
+- **Status:** Phase 1 is in progress; the clean copy, PowerShell launcher and six remote CI checks passed.
 - **Current phase:** 1 — Stabilize the current version.
-- **Next task:** Push `feat/terminal-first-open-source`, verify all six CI checks on
-  the pull request and merge into `main`.
+- **Next task:** Prepare initial release-candidate notes describing supported scope
+  and known limits. Integration is tracked in [PR #1](https://github.com/alitalhagezgin/brainova/pull/1).
 - **Baseline validation:** 66 automated tests, 52 generated entries and document-link
   checks passed. This is not a remote CI result or live certification of every platform.
 - **Existing foundation:** Shared core, Claude Code/Codex entries, English/Turkish use,
   terminal helpers, Windows PowerShell launcher and optional Pixel Agents observer.
 - **Live-test scope:** See the [compatibility record](../uyumluluk-kontrolu.md).
+- **Integration validation:** [Clean-copy, PowerShell and GitHub CI record](../test-sonuclari/2026-12-04-integration.json).
 
 In a new Codex session, you can say:
 
@@ -49,8 +50,8 @@ validation evidence and remaining limits. Do not present an earlier check as a f
 
 - [x] Review pending changes and separate them into understandable change groups.
 - [x] Verify setup and first use in a clean copy containing only public files.
-- [ ] Exercise the Windows PowerShell launcher with environments including real Python and Store aliases.
-- [ ] Run the GitHub CI matrix on Windows/macOS/Linux with Python 3.11/3.13; record actual results.
+- [x] Exercise the Windows PowerShell launcher with environments including real Python and Store aliases.
+- [x] Run the GitHub CI matrix on Windows/macOS/Linux with Python 3.11/3.13; record actual results.
 - [ ] Prepare initial release-candidate notes covering support and known limits.
 
 **Deliverable:** A reproducible initial release candidate with recorded checks.
@@ -60,7 +61,10 @@ Clean-copy testing must not depend on the user's existing competitions or machin
 Pixel Agents and documentation were grouped for review in one integration PR. The 190
 public indexed files were audited. An export from the index passed 66 tests, 52 entry
 checks, document checks, `doctor`, an empty workspace list, English initialization and
-both status entries. No new model calls were made; remote CI is still pending.
+both status entries. PowerShell 5.1 and 7 passed Store-alias/uv fallback, real Python on
+PATH and missing-runtime checks. All six GitHub CI matrix cells passed. The
+[integration record](../test-sonuclari/2026-12-04-integration.json) identifies the tested
+commit and actual CI run. No new model calls were made.
 
 ## 2. Workspace data reliability
 

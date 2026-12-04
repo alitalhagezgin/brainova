@@ -176,3 +176,24 @@ yardımcı testi npm veya model çağırmaz. Bu sonuç Windows'taki iki Türkçe
 ve hook kapalı modla sınırlıdır. Codex, bütün 18 profil, başka işletim sistemleri, hook
 modu veya gömülü terminal canlı doğrulanmış sayılmaz. Ham kayıtlar, token'lar ve ekran
 görüntüleri yalnız özel geçici pilot klasöründe tutulur.
+
+## İlk uzak CI ve entegrasyon kontrolü — 2026-12-04
+
+İlk paylaşım için Git indeksindeki 190 dosya kapsam ve kimlik bilgisi örüntüleri
+bakımından denetlendi. Yalnız paylaşılabilir dosyalardan çıkarılan temiz kopyada
+66 test, 52 giriş ve belge/dil kontrolleri geçti. Boş liste, İngilizce çalışma başlangıcı,
+okunabilir/JSON durum ve yalnız CLI sürümünü sorgulayan `doctor` ayrıca doğrulandı.
+
+PowerShell 5.1 ve 7'de Store kısayolunu atlayıp mevcut uv Python'unu bulma,
+PATH'teki gerçek Python'u kullanma ve Python/uv bulunamayınca anlaşılır hatayla `1`
+çıkışı verme senaryoları geçti. Bunlar yerel yardımcı kontrolleridir.
+
+`8e2370b6b3530dec5e873439ebf7416b3c0249c3` commit'inin
+[gerçek GitHub CI çalıştırmasında](https://github.com/alitalhagezgin/brainova/actions/runs/47386561949)
+Windows/macOS/Linux ile Python 3.11/3.13'ün altı birleşimi de başarılı oldu. Her hücre
+66 test, 52 giriş ve belge kontrollerini yürüttü.
+[Temizlenmiş entegrasyon kaydı](test-sonuclari/2026-12-04-integration.json) commit ve kapsamı belirtir.
+
+Bu aşamada model çağrısı yapılmadı. Uzak otomatik test başarısı, önceki Windows canlı
+denemelerinin kapsamını başka işletim sistemi, dil veya role genişletmez. Denetim
+betiklerindeki ilk çağrı/alan seçimi hataları ürün hatası olarak sayılmadı; kayıtta ayrıldı.

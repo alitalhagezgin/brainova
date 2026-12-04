@@ -2,6 +2,8 @@
 
 ## Yayımlanmamış
 
+- İlk entegrasyon commit'i GitHub CI'da Windows/macOS/Linux ve Python 3.11/3.13'ün
+  altı birleşiminde geçti; temiz kopya ve PowerShell doğrulamaları ayrı kaydedildi.
 - Altı aşamalı gelişim planı, görev kutuları ve oturumlar arası devam noktası iki dilde
   repoya kaydedildi; README ve agent giriş talimatlarından erişim eklendi.
 - Türkçe/İngilizce README ve tanıtım metinleri terminal kullanımı, kullanıcı yönlendirmesi,

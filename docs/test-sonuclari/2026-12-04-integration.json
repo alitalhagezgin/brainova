@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-04",
+  "scope": "Public-only integration validation; no model calls",
+  "pull_request": "https://github.com/alitalhagezgin/brainova/pull/1",
+  "tested_source_commit": "8e2370b6b3530dec5e873439ebf7416b3c0249c3",
+  "public_file_audit": {
+    "indexed_text_files": 190,
+    "private_workspace_and_configuration_paths_excluded": true,
+    "credential_and_machine_path_pattern_scan": "passed"
+  },
+  "local_public_export": {
+    "platform": "Windows",
+    "python": "3.14.4",
+    "source": "Clean export of the Git index; no private competitions or graph data",
+    "unit_tests": 66,
+    "generated_entries": 52,
+    "documentation_and_locale_checks": "passed",
+    "doctor_claude_version_only": "passed",
+    "empty_workspace_list": "passed",
+    "english_workspace_initialization": "passed",
+    "readable_and_json_status": "passed",
+    "ui_graph_and_local_settings_absent": true
+  },
+  "powershell_adhoc_checks": {
+    "platform": "Windows",
+    "versions": ["5.1", "7"],
+    "store_alias_skipped_with_existing_uv_runtime": "passed in both versions",
+    "real_python_on_path": "passed in both versions",
+    "no_python_or_uv_on_path": "exit 1 with an actionable error in both versions",
+    "python_downloaded": false,
+    "global_path_changed": false
+  },
+  "github_ci": {
+    "workflow": "Repo kontrolleri",
+    "event": "push",
+    "run_id": 47386561949,
+    "url": "https://github.com/alitalhagezgin/brainova/actions/runs/47386561949",
+    "head_commit": "8e2370b6b3530dec5e873439ebf7416b3c0249c3",
+    "conclusion": "success",
+    "unit_tests_per_job": 66,
+    "generated_entries_per_job": 52,
+    "commands": [
+      "python scripts/build_adapters.py --check",
+      "python scripts/check_repo.py",
+      "python -B -m unittest discover -s tests -v"
+    ],
+    "matrix": [
+      {"os": "ubuntu-latest", "python": "3.11", "conclusion": "success"},
+      {"os": "ubuntu-latest", "python": "3.13", "conclusion": "success"},
+      {"os": "windows-latest", "python": "3.11", "conclusion": "success"},
+      {"os": "windows-latest", "python": "3.13", "conclusion": "success"},
+      {"os": "macos-latest", "python": "3.11", "conclusion": "success"},
+      {"os": "macos-latest", "python": "3.13", "conclusion": "success"}
+    ]
+  },
+  "limits": [
+    "This record identifies the first successful integration commit and CI run; it does not claim that later commits were tested by that same run.",
+    "CI validates automated behavior, generated entries and document links; it does not launch Claude, Codex or Pixel Agents model/browser sessions.",
+    "Windows PowerShell launcher scenarios were checked locally, separately from the CI matrix.",
+    "The initial clean-copy audit helper expected an errors key instead of the documented issues key; correcting that helper allowed the remaining checks to pass without product changes.",
+    "The initial launcher-check harness selected two pwsh executables as one value; selecting one executable corrected the harness without product changes.",
+    "The stdin-based audit invocation entered an interactive interpreter and was stopped; the successful audit used a temporary script file. No model calls or repository content changes resulted from that invocation."
+  ]
+}
