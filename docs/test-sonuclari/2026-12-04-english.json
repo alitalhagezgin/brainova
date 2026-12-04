@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "platform": "Windows",
+  "language": "en",
+  "engine": "Codex CLI",
+  "version": "0.173.0-alpha.4.1",
+  "python": "3.14.4",
+  "model_selection": "Client/account default; model not pinned.",
+  "status": "passed",
+  "elapsed_seconds": 68.2,
+  "input": "Public-only temporary repository copy; pre-approved fictional English brief/rubric and existing U-01 card from campus-sharing-en. No private competition data.",
+  "scenario": "Start a CTO-only review round, write a concise English report with canonical metadata, stop before moderator/archive.",
+  "checks": {
+    "english_state": true,
+    "cto_only": true,
+    "report_valid": true,
+    "moderator_pending": true,
+    "no_pending_reviewers": true,
+    "no_synthesis": true,
+    "no_archive": true,
+    "preserved_01-brief.md": true,
+    "preserved_01-rubrik.md": true,
+    "preserved_05-secim.md": true,
+    "canonical_headers": true,
+    "shared_core_unchanged": true
+  },
+  "manual_review": {
+    "english_prose_and_required_sections": true,
+    "one_person_eight_hour_no_app_constraints_preserved": true,
+    "unknown_permission_and_demand_not_invented": true,
+    "no_actual_pilot_or_research_claimed": true,
+    "main_context_independence_limit_disclosed": true
+  },
+  "limits": [
+    "One supplied-context CTO report; not every English workflow or a full competition from scratch.",
+    "CTO perspective ran in the main context as explicitly requested; no subagent or native custom-profile certification.",
+    "Claude English behavior was not tested. Earlier Turkish CLI results remain separate.",
+    "Project-local Codex configuration stayed untrusted; no permanent trust or account settings changed.",
+    "Windows sandbox output could not be read from the parent process. Read-only helper/SHA verification ran inside the test sandbox and its transcript was inspected. An initial readback script outside the workspace was denied; inline readback succeeded."
+  ],
+  "raw_transcripts": "Retained only in the temporary test directory; not published."
+}

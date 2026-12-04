@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "slug": "kampus-paylasim",
+  "route": "kesif",
+  "brief_approval": "536a52d2898ed6c96878ad0c0bfc6134ae140bc7d3d6ea28e8347cb433c75077",
+  "active_round": null,
+  "rounds": [
+    {
+      "id": 1,
+      "input": "05-secim.md",
+      "input_sha256": "2c19aaeb968b871c3bbb5f3a4d072a66a5b7fa4d1b472650cb30d744efa624ba",
+      "output": "07-sentez-v1.md",
+      "roles": [
+        "cto",
+        "hedef-kullanici"
+      ],
+      "started_at": "2030-02-01T12:00:00+00:00",
+      "brief_sha256": "536a52d2898ed6c96878ad0c0bfc6134ae140bc7d3d6ea28e8347cb433c75077",
+      "output_sha256": "ee1db8c922c2aafe9b257d250dfa8cdc34d2ae6864f84cff6af43ec8247958dd",
+      "archive": "06-degerlendirme/arsiv/tur-1",
+      "closed_at": "2030-02-01T12:00:00+00:00"
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Kurgu kullanıcı brief/rubriği onayladı; H-02 seçildi, yeni uygulama önerisi reddedildi."
+    },
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Değerlendirme kapsamı: cto, hedef-kullanici"
+    },
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Kurgu kullanıcı sentez v1 ile sunuma geçmeyi seçti."
+    }
+  ]
+}

@@ -1,14 +1,11 @@
-# Brainova — graphify bilgi grafiğine girmeyecek dosyalar
-# Yarışma şablonundaki tek satırlık boş yer tutucular (00-ekip.md ve durum.md grafikte kalır)
-yarismalar/_sablon/00-kaynak/
-yarismalar/_sablon/01-*
-yarismalar/_sablon/02-fikirler/
-yarismalar/_sablon/03-*
-yarismalar/_sablon/04-*
-yarismalar/_sablon/05-*
-yarismalar/_sablon/06-degerlendirme/
-yarismalar/_sablon/07-*
-yarismalar/_sablon/08-sunum/
-
-# Graf birlestirme kurali (betik + takma ad listesi) grafa girmez
+# Boş şablonlar ve aynı kaynağı işaret eden araç girişleri grafa tekrar girmesin.
+yarismalar/_sablon/
+.claude/agents/
+.claude/commands/
 .claude/graf/
+.codex/
+.agents/
+scripts/
+tests/
+.github/
+ornekler/

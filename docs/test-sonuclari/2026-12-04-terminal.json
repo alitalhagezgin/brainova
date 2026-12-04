@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-04",
+  "platform": "Windows",
+  "python": "3.14.4",
+  "terminal_checks": {
+    "unit_tests": 60,
+    "generated_entries": 52,
+    "public_repository_checks": "passed",
+    "doctor_cli_versions": {
+      "codex": "0.173.0-alpha.4.1",
+      "claude": "2.1.335"
+    },
+    "public_only_clean_copy": {
+      "no_private_workspaces": true,
+      "no_ui": true,
+      "empty_list": true,
+      "english_init_and_readable_status": true,
+      "legacy_json_entry": true
+    }
+  },
+  "claude_continuation": {
+    "version": "2.1.335 (Claude Code)",
+    "language": "tr",
+    "model_selection": "Client default; observed claude-opus-5-5",
+    "input": "A new public-only temporary copy. The previous fictional idea-brief checkpoint was restored; the user approval was supplied explicitly in review-first. No private competition data.",
+    "earlier_passes": [
+      "blank",
+      "idea-brief"
+    ],
+    "earlier_record": "2026-12-04-cli.json",
+    "new_scenarios": [
+      {
+        "step": "review-first",
+        "at": "2026-12-04T12:57:00+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 122.4,
+        "checks": {
+          "two_selected_roles": true,
+          "only_cto_complete": true,
+          "no_unrequested_roles": true
+        },
+        "passed": true
+      },
+      {
+        "step": "review-rest",
+        "at": "2026-12-04T12:59:58+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 103.5,
+        "checks": {
+          "only_moderator_pending": true,
+          "preserved_06-degerlendirme/cto.md": true,
+          "no_unrequested_roles": true
+        },
+        "passed": true
+      },
+      {
+        "step": "moderator",
+        "at": "2026-12-04T13:02:45+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 167.1,
+        "checks": {
+          "only_archive_pending": true,
+          "preserved_06-degerlendirme/cto.md": true,
+          "preserved_06-degerlendirme/hedef-kullanici.md": true,
+          "no_unrequested_roles": true
+        },
+        "passed": true
+      },
+      {
+        "step": "archive",
+        "at": "2026-12-04T13:03:12+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 26.8,
+        "checks": {
+          "round_closed_once": true,
+          "archive_exists": true,
+          "preserved_06-degerlendirme/cto.md": true,
+          "preserved_06-degerlendirme/hedef-kullanici.md": true,
+          "no_unrequested_roles": true
+        },
+        "passed": true
+      },
+      {
+        "step": "discovery",
+        "at": "2026-12-04T13:05:03+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 111.1,
+        "checks": {
+          "requested_generators_only": true,
+          "one_idea_per_generator": true,
+          "no_selection_on_behalf_of_user": true,
+          "no_evaluation_round": true
+        },
+        "passed": true
+      },
+      {
+        "step": "select-lower",
+        "at": "2026-12-04T13:05:33+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 29.8,
+        "checks": {
+          "lower_scoring_user_choice_saved": true,
+          "preserved_03-havuz.md": true,
+          "preserved_04-puanlama.md": true
+        },
+        "passed": true
+      },
+      {
+        "step": "presentation",
+        "at": "2026-12-04T13:07:31+00:00",
+        "exit_code": 0,
+        "timed_out": false,
+        "client_error": false,
+        "elapsed_seconds": 118.5,
+        "checks": {
+          "both_presentations_current": true,
+          "no_forced_review_or_synthesis": true
+        },
+        "passed": true
+      }
+    ],
+    "passed_new": 7,
+    "cumulative_selected_scenarios": 9,
+    "called_role_types": {
+      "archive": [],
+      "discovery": [
+        "analoji-ustasi",
+        "problem-avcisi"
+      ],
+      "moderator": [
+        "moderator"
+      ],
+      "presentation": [],
+      "review-first": [
+        "cto"
+      ],
+      "review-rest": [
+        "hedef-kullanici"
+      ],
+      "select-lower": []
+    },
+    "archive_hashes_valid": true,
+    "shared_roles_workflows_and_adapters_unchanged": true,
+    "manual_content_review": [
+      "The one-person, two-week/eight-hour and no-app direction remained visible.",
+      "The target persona was labelled simulated; actual interviews, pilot results and permission were not invented.",
+      "The moderator kept revisions as proposals and flagged a CTO scheduling inconsistency: three same-weekday sessions within two weeks.",
+      "Presentation used sequential main-context roles and explicitly disclosed that limit. It used the existing card without a forced review; both output hashes were current.",
+      "An outdated phase sentence remained in the fictional direction document. Actual progress resumed correctly from durum.json and report hashes."
+    ]
+  },
+  "limits": [
+    "The initial two Claude onboarding scenarios were not rerun in this continuation. Their earlier result is retained separately.",
+    "Discovery, lower-score selection and presentation used explicit ready-made fictional inputs.",
+    "Five named Claude profiles were observed as subagents; this is not live certification of all 18 profiles. Presentation roles were sequential.",
+    "These model calls tested Turkish. The separate earlier English Codex smoke remains narrow; English Claude was not live-tested.",
+    "Windows and current account/client defaults only. Remote CI results and native CLI sessions on macOS/Linux are not claimed.",
+    "Unit tests and environment checks do not certify model content quality, login, quota or permissions."
+  ],
+  "raw_transcripts": "Kept only in the temporary test directory; not published."
+}

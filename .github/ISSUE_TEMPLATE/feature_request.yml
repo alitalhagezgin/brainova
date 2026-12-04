@@ -1,0 +1,16 @@
+name: Öneri
+description: Kullanım ihtiyacı, rol, akış veya araç desteği önerin.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Hangi ihtiyacı çözecek?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Önerilen davranış ve kullanım örneği
+      description: Kullanıcının kararlarına ve mevcut akışa etkisini açıklayın.
+    validations:
+      required: true

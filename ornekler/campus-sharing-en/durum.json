@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "slug": "campus-sharing-en",
+  "language": "en",
+  "route": "fikrim-var",
+  "brief_approval": "7a73553c9653b64306b46f1a063e487b95c4df43ce63e5771d2ea48bbdba93e9",
+  "active_round": null,
+  "rounds": [
+    {
+      "id": 1,
+      "input": "05-secim.md",
+      "input_sha256": "adb4fec58f3acdb2f3a1e12337ba2f98ca473571b4bab9a5e0f25b868a8cccc2",
+      "brief_sha256": "7a73553c9653b64306b46f1a063e487b95c4df43ce63e5771d2ea48bbdba93e9",
+      "output": "07-sentez-v1.md",
+      "roles": [
+        "cto"
+      ],
+      "started_at": "2030-02-01T12:00:00+00:00",
+      "output_sha256": "ca7c2b8571e39d25bd00779f85079bef65a673358bbfd4f968f13051989377da",
+      "archive": "06-degerlendirme/arsiv/tur-1",
+      "closed_at": "2030-02-01T12:00:00+00:00"
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Fictional user approved the brief/rubric, brought U-01 and rejected an app."
+    },
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Review scope: cto"
+    },
+    {
+      "at": "2030-02-01T12:00:00+00:00",
+      "text": "Fictional user selected presentation preparation without another review."
+    }
+  ]
+}

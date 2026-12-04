@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-04",
+  "platform": "Windows",
+  "python": "3.14.4",
+  "pixel_agents": {
+    "version": "1.6.0",
+    "source": "https://github.com/pixel-agents-hq/pixel-agents",
+    "inspected_source_commit": "4dd14d612fd37d89ffbbc977959f572395c4eec8",
+    "npm_integrity": "sha512-LcERM3gY70FPGU2VTew2I8kSElZawyQOUqmYbm56NhB1G9PJRJGotM0EhEIcZZnqIXrarUH6e9TnyulKNZMrhw==",
+    "node": "24.11.1",
+    "npm": "11.6.2",
+    "installed_outside_repo": true,
+    "npm_lifecycle_scripts_disabled": true,
+    "optional_native_terminal_dependencies_omitted": true
+  },
+  "mode": {
+    "host": "127.0.0.1",
+    "embedded_terminal": false,
+    "hooks": false,
+    "watch_all_sessions": false,
+    "browser": "View only; tokenless local connection",
+    "detection": "Actual Claude JSONL transcripts; no synthetic session/event injection"
+  },
+  "input": "Public-only temporary Brainova copy; explicit fictional brief/rubric/card approval, one-person/eight-hour/no-app constraints, selected CTO and target-user roles. No private competition data.",
+  "first_attempt": {
+    "status": "failed",
+    "exit_code": 1,
+    "timed_out": true,
+    "elapsed_seconds": 300.4,
+    "observed_characters": 0,
+    "cause": "The harness launched Claude using the Windows 8.3 TEMP alias. Pixel resolved the long path, so it watched a different encoded session directory; subagent writes through the short alias were denied. This attempt is not counted as passed."
+  },
+  "canonical_path_continuation": {
+    "status": "passed",
+    "elapsed_seconds": 64.1,
+    "permission_mode_unchanged": true,
+    "model_selection": "Client default; observed claude-opus-5-5",
+    "claude_code": "2.1.335",
+    "native_role_calls": [
+      "cto",
+      "hedef-kullanici"
+    ],
+    "unique_visual_subtask_ids": 2,
+    "maximum_rendered_characters": 3,
+    "character_scope": "One main session and two distinct subagent characters. Activity events were observed while the real roles ran.",
+    "subagent_activity_messages_observed": 19,
+    "browser_errors": [],
+    "checks": {
+      "two_selected_roles": true,
+      "both_reports_current": true,
+      "moderator_pending": true,
+      "no_synthesis": true,
+      "claude_settings_unchanged": true,
+      "public_files_unchanged": true,
+      "preserved_01-brief.md": true,
+      "preserved_01-rubrik.md": true,
+      "preserved_05-secim.md": true
+    }
+  },
+  "automated_checks": {
+    "unit_tests": 66,
+    "generated_entries": 52,
+    "repository_links_and_locales": "passed"
+  },
+  "limits": [
+    "Claude Code only; Codex is not an upstream supported provider in this version.",
+    "One Windows fictional two-role pilot; not all 18 roles, other models, other operating systems, hook mode or the embedded terminal.",
+    "The first timeout/path failure is retained. The continuation used the canonical resolved working directory and the same approved scope/permission mode.",
+    "Transcript-based event streams can lag or repeat tool-start frames. Two unique tool IDs were observed, not six separate role calls.",
+    "Pixel activity and tool permission events do not establish Brainova approval or report freshness; the helper verified both reports separately.",
+    "Session persistence was enabled for actual observation; fictional test sessions can appear in Claude history.",
+    "No raw transcripts, tokens, user settings content or screenshots/assets are redistributed with this record."
+  ],
+  "raw_artifacts": "Private temporary pilot directory only."
+}
